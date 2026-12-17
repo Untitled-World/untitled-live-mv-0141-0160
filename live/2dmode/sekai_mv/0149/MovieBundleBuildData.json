@@ -1,0 +1,247 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 14943488,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "kanadetomosusora-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "kanadetomosusora-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "kanadetomosusora-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "kanadetomosusora-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "kanadetomosusora-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "kanadetomosusora-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "kanadetomosusora-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "kanadetomosusora-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "kanadetomosusora-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "kanadetomosusora-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "kanadetomosusora-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "kanadetomosusora-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "kanadetomosusora-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "kanadetomosusora-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "kanadetomosusora-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "kanadetomosusora-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "kanadetomosusora-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "kanadetomosusora-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "kanadetomosusora-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "kanadetomosusora-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "kanadetomosusora-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "kanadetomosusora-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "kanadetomosusora-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "kanadetomosusora-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "kanadetomosusora-025.usm.bytes"
+    },
+    {
+      "index": 25,
+      "usmFileName": "kanadetomosusora-026.usm.bytes"
+    },
+    {
+      "index": 26,
+      "usmFileName": "kanadetomosusora-027.usm.bytes"
+    },
+    {
+      "index": 27,
+      "usmFileName": "kanadetomosusora-028.usm.bytes"
+    },
+    {
+      "index": 28,
+      "usmFileName": "kanadetomosusora-029.usm.bytes"
+    },
+    {
+      "index": 29,
+      "usmFileName": "kanadetomosusora-030.usm.bytes"
+    },
+    {
+      "index": 30,
+      "usmFileName": "kanadetomosusora-031.usm.bytes"
+    },
+    {
+      "index": 31,
+      "usmFileName": "kanadetomosusora-032.usm.bytes"
+    },
+    {
+      "index": 32,
+      "usmFileName": "kanadetomosusora-033.usm.bytes"
+    },
+    {
+      "index": 33,
+      "usmFileName": "kanadetomosusora-034.usm.bytes"
+    },
+    {
+      "index": 34,
+      "usmFileName": "kanadetomosusora-035.usm.bytes"
+    },
+    {
+      "index": 35,
+      "usmFileName": "kanadetomosusora-036.usm.bytes"
+    },
+    {
+      "index": 36,
+      "usmFileName": "kanadetomosusora-037.usm.bytes"
+    },
+    {
+      "index": 37,
+      "usmFileName": "kanadetomosusora-038.usm.bytes"
+    },
+    {
+      "index": 38,
+      "usmFileName": "kanadetomosusora-039.usm.bytes"
+    },
+    {
+      "index": 39,
+      "usmFileName": "kanadetomosusora-040.usm.bytes"
+    },
+    {
+      "index": 40,
+      "usmFileName": "kanadetomosusora-041.usm.bytes"
+    },
+    {
+      "index": 41,
+      "usmFileName": "kanadetomosusora-042.usm.bytes"
+    },
+    {
+      "index": 42,
+      "usmFileName": "kanadetomosusora-043.usm.bytes"
+    },
+    {
+      "index": 43,
+      "usmFileName": "kanadetomosusora-044.usm.bytes"
+    },
+    {
+      "index": 44,
+      "usmFileName": "kanadetomosusora-045.usm.bytes"
+    },
+    {
+      "index": 45,
+      "usmFileName": "kanadetomosusora-046.usm.bytes"
+    },
+    {
+      "index": 46,
+      "usmFileName": "kanadetomosusora-047.usm.bytes"
+    },
+    {
+      "index": 47,
+      "usmFileName": "kanadetomosusora-048.usm.bytes"
+    },
+    {
+      "index": 48,
+      "usmFileName": "kanadetomosusora-049.usm.bytes"
+    },
+    {
+      "index": 49,
+      "usmFileName": "kanadetomosusora-050.usm.bytes"
+    },
+    {
+      "index": 50,
+      "usmFileName": "kanadetomosusora-051.usm.bytes"
+    },
+    {
+      "index": 51,
+      "usmFileName": "kanadetomosusora-052.usm.bytes"
+    },
+    {
+      "index": 52,
+      "usmFileName": "kanadetomosusora-053.usm.bytes"
+    },
+    {
+      "index": 53,
+      "usmFileName": "kanadetomosusora-054.usm.bytes"
+    },
+    {
+      "index": 54,
+      "usmFileName": "kanadetomosusora-055.usm.bytes"
+    },
+    {
+      "index": 55,
+      "usmFileName": "kanadetomosusora-056.usm.bytes"
+    },
+    {
+      "index": 56,
+      "usmFileName": "kanadetomosusora-057.usm.bytes"
+    },
+    {
+      "index": 57,
+      "usmFileName": "kanadetomosusora-058.usm.bytes"
+    }
+  ]
+}
