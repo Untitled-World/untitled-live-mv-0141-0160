@@ -1,0 +1,355 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 22136352,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "ainomaterial-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "ainomaterial-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "ainomaterial-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "ainomaterial-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "ainomaterial-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "ainomaterial-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "ainomaterial-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "ainomaterial-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "ainomaterial-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "ainomaterial-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "ainomaterial-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "ainomaterial-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "ainomaterial-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "ainomaterial-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "ainomaterial-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "ainomaterial-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "ainomaterial-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "ainomaterial-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "ainomaterial-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "ainomaterial-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "ainomaterial-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "ainomaterial-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "ainomaterial-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "ainomaterial-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "ainomaterial-025.usm.bytes"
+    },
+    {
+      "index": 25,
+      "usmFileName": "ainomaterial-026.usm.bytes"
+    },
+    {
+      "index": 26,
+      "usmFileName": "ainomaterial-027.usm.bytes"
+    },
+    {
+      "index": 27,
+      "usmFileName": "ainomaterial-028.usm.bytes"
+    },
+    {
+      "index": 28,
+      "usmFileName": "ainomaterial-029.usm.bytes"
+    },
+    {
+      "index": 29,
+      "usmFileName": "ainomaterial-030.usm.bytes"
+    },
+    {
+      "index": 30,
+      "usmFileName": "ainomaterial-031.usm.bytes"
+    },
+    {
+      "index": 31,
+      "usmFileName": "ainomaterial-032.usm.bytes"
+    },
+    {
+      "index": 32,
+      "usmFileName": "ainomaterial-033.usm.bytes"
+    },
+    {
+      "index": 33,
+      "usmFileName": "ainomaterial-034.usm.bytes"
+    },
+    {
+      "index": 34,
+      "usmFileName": "ainomaterial-035.usm.bytes"
+    },
+    {
+      "index": 35,
+      "usmFileName": "ainomaterial-036.usm.bytes"
+    },
+    {
+      "index": 36,
+      "usmFileName": "ainomaterial-037.usm.bytes"
+    },
+    {
+      "index": 37,
+      "usmFileName": "ainomaterial-038.usm.bytes"
+    },
+    {
+      "index": 38,
+      "usmFileName": "ainomaterial-039.usm.bytes"
+    },
+    {
+      "index": 39,
+      "usmFileName": "ainomaterial-040.usm.bytes"
+    },
+    {
+      "index": 40,
+      "usmFileName": "ainomaterial-041.usm.bytes"
+    },
+    {
+      "index": 41,
+      "usmFileName": "ainomaterial-042.usm.bytes"
+    },
+    {
+      "index": 42,
+      "usmFileName": "ainomaterial-043.usm.bytes"
+    },
+    {
+      "index": 43,
+      "usmFileName": "ainomaterial-044.usm.bytes"
+    },
+    {
+      "index": 44,
+      "usmFileName": "ainomaterial-045.usm.bytes"
+    },
+    {
+      "index": 45,
+      "usmFileName": "ainomaterial-046.usm.bytes"
+    },
+    {
+      "index": 46,
+      "usmFileName": "ainomaterial-047.usm.bytes"
+    },
+    {
+      "index": 47,
+      "usmFileName": "ainomaterial-048.usm.bytes"
+    },
+    {
+      "index": 48,
+      "usmFileName": "ainomaterial-049.usm.bytes"
+    },
+    {
+      "index": 49,
+      "usmFileName": "ainomaterial-050.usm.bytes"
+    },
+    {
+      "index": 50,
+      "usmFileName": "ainomaterial-051.usm.bytes"
+    },
+    {
+      "index": 51,
+      "usmFileName": "ainomaterial-052.usm.bytes"
+    },
+    {
+      "index": 52,
+      "usmFileName": "ainomaterial-053.usm.bytes"
+    },
+    {
+      "index": 53,
+      "usmFileName": "ainomaterial-054.usm.bytes"
+    },
+    {
+      "index": 54,
+      "usmFileName": "ainomaterial-055.usm.bytes"
+    },
+    {
+      "index": 55,
+      "usmFileName": "ainomaterial-056.usm.bytes"
+    },
+    {
+      "index": 56,
+      "usmFileName": "ainomaterial-057.usm.bytes"
+    },
+    {
+      "index": 57,
+      "usmFileName": "ainomaterial-058.usm.bytes"
+    },
+    {
+      "index": 58,
+      "usmFileName": "ainomaterial-059.usm.bytes"
+    },
+    {
+      "index": 59,
+      "usmFileName": "ainomaterial-060.usm.bytes"
+    },
+    {
+      "index": 60,
+      "usmFileName": "ainomaterial-061.usm.bytes"
+    },
+    {
+      "index": 61,
+      "usmFileName": "ainomaterial-062.usm.bytes"
+    },
+    {
+      "index": 62,
+      "usmFileName": "ainomaterial-063.usm.bytes"
+    },
+    {
+      "index": 63,
+      "usmFileName": "ainomaterial-064.usm.bytes"
+    },
+    {
+      "index": 64,
+      "usmFileName": "ainomaterial-065.usm.bytes"
+    },
+    {
+      "index": 65,
+      "usmFileName": "ainomaterial-066.usm.bytes"
+    },
+    {
+      "index": 66,
+      "usmFileName": "ainomaterial-067.usm.bytes"
+    },
+    {
+      "index": 67,
+      "usmFileName": "ainomaterial-068.usm.bytes"
+    },
+    {
+      "index": 68,
+      "usmFileName": "ainomaterial-069.usm.bytes"
+    },
+    {
+      "index": 69,
+      "usmFileName": "ainomaterial-070.usm.bytes"
+    },
+    {
+      "index": 70,
+      "usmFileName": "ainomaterial-071.usm.bytes"
+    },
+    {
+      "index": 71,
+      "usmFileName": "ainomaterial-072.usm.bytes"
+    },
+    {
+      "index": 72,
+      "usmFileName": "ainomaterial-073.usm.bytes"
+    },
+    {
+      "index": 73,
+      "usmFileName": "ainomaterial-074.usm.bytes"
+    },
+    {
+      "index": 74,
+      "usmFileName": "ainomaterial-075.usm.bytes"
+    },
+    {
+      "index": 75,
+      "usmFileName": "ainomaterial-076.usm.bytes"
+    },
+    {
+      "index": 76,
+      "usmFileName": "ainomaterial-077.usm.bytes"
+    },
+    {
+      "index": 77,
+      "usmFileName": "ainomaterial-078.usm.bytes"
+    },
+    {
+      "index": 78,
+      "usmFileName": "ainomaterial-079.usm.bytes"
+    },
+    {
+      "index": 79,
+      "usmFileName": "ainomaterial-080.usm.bytes"
+    },
+    {
+      "index": 80,
+      "usmFileName": "ainomaterial-081.usm.bytes"
+    },
+    {
+      "index": 81,
+      "usmFileName": "ainomaterial-082.usm.bytes"
+    },
+    {
+      "index": 82,
+      "usmFileName": "ainomaterial-083.usm.bytes"
+    },
+    {
+      "index": 83,
+      "usmFileName": "ainomaterial-084.usm.bytes"
+    },
+    {
+      "index": 84,
+      "usmFileName": "ainomaterial-085.usm.bytes"
+    }
+  ]
+}
